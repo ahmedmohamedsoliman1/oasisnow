@@ -16,8 +16,8 @@ class AuthViewModel extends ChangeNotifier{
   bool isSignUpMode = false ;
   String? errorMessage;
 
-  bool passwordObs = false ;
-  bool rePasswordObs = false ;
+  bool passwordObs = true ;
+  bool rePasswordObs = true ;
 
   void toggleAuthMode() {
     isSignUpMode = true;
