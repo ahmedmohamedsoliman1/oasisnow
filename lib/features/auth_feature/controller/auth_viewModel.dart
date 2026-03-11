@@ -16,6 +16,9 @@ class AuthViewModel extends ChangeNotifier{
   bool isSignUpMode = false ;
   String? errorMessage;
 
+  bool passwordObs = false ;
+  bool rePasswordObs = false ;
+
   void toggleAuthMode() {
     isSignUpMode = true;
     notifyListeners();
@@ -23,6 +26,16 @@ class AuthViewModel extends ChangeNotifier{
 
   void setErrorMessage(String? message) {
     errorMessage = message;
+    notifyListeners();
+  }
+
+  void togglePasswordObs() {
+    passwordObs = !passwordObs;
+    notifyListeners();
+  }
+
+  void toggleRePasswordObs() {
+    rePasswordObs = !rePasswordObs;
     notifyListeners();
   }
 }

@@ -3,7 +3,7 @@ import 'package:oasisnow/config/extensions/size_extension.dart';
 
 Widget buildInfiniteList(ScrollController controller , List<String> imagesList , BuildContext context) {
   return SizedBox(
-    height: context.screenHeight * 0.22,
+    height: context.screenHeight * 0.2,
     child: ListView.separated(
       separatorBuilder: (context , index) {
         return const SizedBox(width: 5,);

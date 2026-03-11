@@ -8,7 +8,7 @@ Widget customButton({
   Gradient? gradient,
   double width = double.infinity,
   double height = 55,
-  double borderRadius = 12,
+  double borderRadius = 16,
   BorderSide? border,
 }) {
   return GestureDetector(
